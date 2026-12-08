@@ -1,0 +1,49 @@
+.nav-item{text-decoration:none}
+
+.page-heading{
+  min-height:120px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:20px;
+  padding:24px 28px;
+  border:1px solid #e9e7ff;
+  border-radius:15px;
+  background:linear-gradient(110deg,#f0efff,#f8f7ff 62%,#eeedff);
+}
+
+.page-heading h1{font-size:25px;letter-spacing:-.8px}
+
+.primary-button{
+  border:0;
+  border-radius:9px;
+  padding:11px 16px;
+  background:#6258e8;
+  color:#fff;
+  font:700 11px Inter,Arial,sans-serif;
+  cursor:pointer;
+}
+
+.page-list{padding:8px 21px}
+
+.page-row{
+  min-height:82px;
+  display:flex;
+  align-items:center;
+  gap:13px;
+  padding:14px 0;
+  border-bottom:1px solid #f0f1f6;
+}
+
+.page-row:last-child{border-bottom:0}
+.page-row strong{display:block;font-size:12px}
+.page-row p{margin-top:5px;font-size:11px;color:#8e94a7}
+.page-row time,.page-row .status{margin-left:auto;font-size:10px;color:#a1a6b5}
+.page-row .status{color:#36a779;background:#eaf8f0;padding:6px 9px;border-radius:6px}
+
+@media(max-width:760px){
+  .page-heading{min-height:110px;padding:18px}
+  .page-heading h1{font-size:21px}
+  .primary-button{padding:9px 11px}
+  .page-list{padding:6px 14px}
+}
